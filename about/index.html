@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About | dr4cun0</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Dhaval Chauhan (dr4cun0), a cyber security analyst working on web and mobile applications, source code, binaries and hardware.">
+  <meta name="theme-color" content="#0a0c0d">
+  <link rel="canonical" href="https://dr4cun0.com/about/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About | dr4cun0">
+  <meta property="og:description" content="About Dhaval Chauhan (dr4cun0), a cyber security analyst working on web and mobile applications, source code, binaries and hardware.">
+  <meta property="og:url" content="https://dr4cun0.com/about/">
+  <meta property="og:image" content="https://dr4cun0.com/hosted/blog/images/avatar.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.ico">
+  <link rel="alternate" type="application/atom+xml" title="dr4cun0 blog" href="https://blog.dr4cun0.com/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612&amp;family=B612+Mono&amp;family=Chakra+Petch:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="../css/site.css">
+  <script src="../js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="wrap top">
+    <a class="brand" href="../">dr4cun0</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="https://blog.dr4cun0.com/">Blog</a></li>
+        <li><a href="../about/" aria-current="page">About</a></li>
+        <li><a href="https://greenhydroponics.notion.site/D-s-Hydroponics-2fd10fb2e12580129b4dee19baac3ccd">Hydroponics</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <!-- Résumé: add resume.pdf next to index.html, then uncomment this line on both pages.
+        <li><a href="/resume.pdf">Résumé</a></li>
+        -->
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wrap section">
+      <div class="prose">
+        <h1 class="page-title">About me</h1>
+        <p class="lede">I’m Dhaval, a cyber security analyst.</p>
+        <p>I started out in 2011 as a backend developer, writing PHP and later Node.js. In 2013 I began hunting for security bugs in applications I hadn’t built. That first year put me in the halls of fame at Google, Microsoft, Twitter and PayPal, and in Yahoo’s top 10 reporters for October.</p>
+        <p>Bug bounties grew into a career. In 2017 I joined the Synack Red Team and became a security engineer at a cryptocurrency exchange, and in 2019 I started at HackerOne as a security analyst.</p>
+        <p>Currently, I’m a Lead Security Analyst at HackerOne. Since early 2025 I’ve also been taking hardware apart: serial consoles, firmware dumps and DEF CON badges. I share what I learn on <a href="https://blog.dr4cun0.com/">my blog</a>.</p>
+        <p>I also grow plants without soil. If that sounds more interesting than security, have a look at <a href="https://greenhydroponics.notion.site/D-s-Hydroponics-2fd10fb2e12580129b4dee19baac3ccd">my hydroponics notes</a>.</p>
+
+        <!-- To add a paragraph, put it above this line in its own <p>...</p>. -->
+      </div>
+    </div>
+
+    <section class="section raised" aria-label="Timeline">
+      <div class="wrap">
+        <!-- The list, newest first. To add something, copy one <li> with its <h3>, "when" line and text. -->
+        <ol class="years">
+          <li>
+            <h2>2026</h2>
+            <ul>
+              <li>
+                <h3>DEF CON 33 and 34 badge firmware</h3>
+                <p class="when">Jul to Dec 2026</p>
+                <p>Dumped the firmware from two Bug Bounty Village badges over ISP with a USBasp and avrdude, which was possible because neither chip had its lock bits set. Traced the flag checks in Ghidra and recovered all five flags from both the <a href="https://blog.dr4cun0.com/posts/unlocking-silicon-hardware-reversing-atmega16a-ctf/">DEF CON 33 badge</a> (ATmega16A) and the <a href="https://blog.dr4cun0.com/posts/defcon-34-bbv-ctf-firmware-dump-writeup/">DEF CON 34 badge</a> (ATmega32), then <a href="https://blog.dr4cun0.com/posts/bbv-ctf-2026-badge-firmware-rebuilt-in-c/">rebuilt the DEF CON 34 firmware as readable C</a>.</p>
+              </li>
+              <li>
+                <h3>D-Link router console</h3>
+                <p class="when">May 2026</p>
+                <p>Published a <a href="https://blog.dr4cun0.com/posts/uart-dlink-router-connection/">guide to the UART console on D-Link routers</a>: identifying the pins with a multimeter, reading the boot log at 115200 baud, and interrupting autoboot to reach the U-Boot prompt.</p>
+              </li>
+              <li>
+                <h3>Hardware and wireless tools</h3>
+                <p class="when">Since May 2026</p>
+                <p>Published <a href="https://github.com/dhaval17">tools on GitHub</a>, including a UART login brute-forcer in Rust, a desktop serial monitor with request replay and payload fuzzing, a USB HID keystroke decoder, and a Wi-Fi analysis app for the Alfa AWUS036H.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2025</h2>
+            <ul>
+              <li>
+                <h3>Lead Security Analyst, HackerOne</h3>
+                <p class="when">Mar 2025 to now</p>
+                <p>Promoted from Senior Product Security Analyst.</p>
+              </li>
+              <li>
+                <h3>Started hardware analysis</h3>
+                <p class="when">Since early 2025</p>
+                <p>Extended my security work from software to physical devices. The write-ups followed in 2026.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2023</h2>
+            <ul>
+              <li>
+                <h3>Senior Product Security Analyst, HackerOne</h3>
+                <p class="when">Mar 2023 to Mar 2025</p>
+                <p>Promoted from Security Analyst II. Broadened my vulnerability assessment expertise to include binary applications, source code, and Web3 and cryptocurrency platforms.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2022</h2>
+            <ul>
+              <li>
+                <h3>Security Analyst II, HackerOne</h3>
+                <p class="when">Mar 2022 to Mar 2023</p>
+                <p>Promoted from Security Analyst. Developed expertise in mobile security by assessing vulnerabilities in Android and iOS applications.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2019</h2>
+            <ul>
+              <li>
+                <h3>Security Analyst, HackerOne</h3>
+                <p class="when">Nov 2019 to Mar 2022</p>
+                <p>Assessed vulnerability reports and wrote concise summaries of the findings for customers.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2017</h2>
+            <ul>
+              <li>
+                <h3>Security Engineer, ThroughBit</h3>
+                <p class="when">Dec 2017 to Nov 2018</p>
+                <p>Responsible for source code review, architecture security assessments, continuous threat monitoring and incident response at a blockchain startup and cryptocurrency exchange.</p>
+              </li>
+              <li>
+                <h3>Synack Red Team</h3>
+                <p class="when">Apr 2017 to Sep 2022</p>
+                <p>Tested web and mobile applications across multiple programs, reporting vulnerabilities for more than five years.</p>
+              </li>
+              <li>
+                <h3>Node.js Developer, Vibes</h3>
+                <p class="when">Apr 2017 to Apr 2018</p>
+                <p>Developed the Node.js APIs and microservices behind an iOS app that connects people with similar preferences.</p>
+              </li>
+              <li>
+                <h3>CVE-2017-7266 in Netflix Security Monkey</h3>
+                <p class="when">Mar 2017</p>
+                <p><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-7266">Open redirect</a> in versions before 0.8.0. The logout function accepted a <code>next</code> parameter that redirected to any domain, regardless of the Host header, and in some cases it could also be used for XSS.</p>
+              </li>
+              <li>
+                <h3>Stored XSS at Onavo</h3>
+                <p class="when">Published Feb 2017</p>
+                <p>Turned a <a href="https://blog.dr4cun0.com/posts/stored-xss-at-exchange-onavo-com/">self-XSS on exchange.onavo.com</a> into an exploitable bug: the app signed people in through an emailed link, so sharing that link would run the payload in someone else’s browser. Fixed by Facebook’s security team.</p>
+              </li>
+              <li>
+                <h3>Security write-ups collection</h3>
+                <p class="when">Since Jan 2017</p>
+                <p>Started a <a href="https://github.com/dhaval17/awsome-security-write-ups-and-POCs">curated list of write-ups and proofs of concept</a>, sorted by bug class from XSS and SSRF to request smuggling and hardware. It has more than 500 stars and 100 forks on GitHub.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2016</h2>
+            <ul>
+              <li>
+                <h3>Subdomain takeover at Trello</h3>
+                <p class="when">Published Oct 2016</p>
+                <p><code>help.trello.com</code> pointed to Help Scout through a CNAME record. Help Scout treated the same name with a <a href="https://blog.dr4cun0.com/posts/that-which-made-the-difference/">trailing dot</a> as a separate domain, so I could claim it and serve my own page there.</p>
+              </li>
+              <li>
+                <h3>CSRF token theft at Etsy</h3>
+                <p class="when">Published Oct 2016</p>
+                <p><a href="https://blog.dr4cun0.com/posts/stealing-etsys-csrf-token-with-s3-bucket/">Chained three weaknesses</a>: a writable S3 bucket, a subdomain pointing at it, and a permissive <code>crossdomain.xml</code>. A Flash file uploaded to the bucket could then read a user’s CSRF token from www.etsy.com.</p>
+              </li>
+              <li>
+                <h3>Developer, Todoed</h3>
+                <p class="when">Jan 2016 to Jul 2016</p>
+                <p>Managed the tech team behind an iOS app and browser extension for shared tasks and notes. The API ran on Django, MySQL and Socket.io, with Backbone.js on the front end.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2015</h2>
+            <ul>
+              <li>
+                <h3>SSRF in Facebook’s developer settings</h3>
+                <p class="when">Published Dec 2015</p>
+                <p>The <a href="https://blog.dr4cun0.com/posts/ssrf-at-update-subscription-menu/">Update Subscription form</a> made Facebook’s servers request the URL and port I entered. Open and closed ports gave responses of different lengths, so I automated a port scan with Burp Intruder.</p>
+              </li>
+              <li>
+                <h3>.DS_Store parser</h3>
+                <p class="when">Dec 2015</p>
+                <p>Released a <a href="https://github.com/dhaval17/DS_Store">Python parser</a> that extracts the file names stored in macOS <code>.DS_Store</code> files.</p>
+              </li>
+              <li>
+                <h3>Heartbleed at Slack</h3>
+                <p class="when">Published Jan 2015</p>
+                <p><a href="https://blog.dr4cun0.com/posts/heartbleed-at-slacks-status-server/">Slack’s status server</a> sat outside the main network and had missed the OpenSSL patch. I confirmed the memory leak with Metasploit, and Slack patched it and replaced the certificate.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2014</h2>
+            <ul>
+              <li>
+                <h3>Hidden sessions in Facebook chat</h3>
+                <p class="when">Jun 2014</p>
+                <p><a href="https://blog.dr4cun0.com/blog/silently-using-facebook-xmpp/">Logging in over XMPP</a> didn’t appear in the account’s list of active sessions, so anyone with the password could stay connected unseen. Facebook fixed it that August.</p>
+              </li>
+              <li>
+                <h3>XSS in PayPal’s OAuth flow</h3>
+                <p class="when">Published May 2014</p>
+                <p>The <a href="https://blog.dr4cun0.com/blog/xss-in-oauth-flow-of-paypal/">OAuth return URL</a> was validated only on the client, so I changed it in Burp Suite to inject a script. The bug allowed account takeover in Opera and older versions of Firefox, and earned a bounty.</p>
+              </li>
+              <li>
+                <h3>Facebook Hall of Fame</h3>
+                <p class="when">Apr 2014</p>
+                <p>Credited on Facebook’s whitehat page for responsible disclosure.</p>
+              </li>
+              <li>
+                <h3>Developer, MyIdealist</h3>
+                <p class="when">Apr 2014 to Jun 2016</p>
+                <p>Developed the PHP backend for a platform where people share, discuss and validate ideas.</p>
+              </li>
+              <li>
+                <h3>Stored XSS at Parse</h3>
+                <p class="when">Jan 2014</p>
+                <p>Parse Gallery reviewed an app only before listing it, so its URL could be <a href="https://blog.dr4cun0.com/posts/stored-xss-at-parse/">swapped for a <code>javascript:</code> link</a> afterwards. Fixed within two weeks and rewarded with a bounty.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2013</h2>
+            <ul>
+              <li>
+                <h3>XSS at Blogger</h3>
+                <p class="when">Oct 2013</p>
+                <p>My <a href="https://blog.dr4cun0.com/blog/xss_at_blogger/">first public write-up</a>. A redirect parameter accepted <code>data:</code> URIs, which could run script in the browser. Google fixed it within days and listed me in its Hall of Fame.</p>
+              </li>
+              <li>
+                <h3>Started bug bounties</h3>
+                <p class="when">Since 2013</p>
+                <p>Reported vulnerabilities to major platforms, reaching <a href="https://web.archive.org/web/20131103014505/http://bugbounty.yahoo.com/security_wall.html">Yahoo’s top 10 reporters for October 2013</a> and AT&amp;T’s top 10 for the second quarter of that year. Also credited by Google, Microsoft, Twitter, PayPal, Oracle and Gallery Project.</p>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h2>2011</h2>
+            <ul>
+              <li>
+                <h3>Developer, Nekster</h3>
+                <p class="when">Jul 2011 to Jan 2013</p>
+                <p>Developed the PHP and MySQL backend for a social network built around one-page websites, and managed the security of its servers.</p>
+              </li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <ul>
+        <li><a href="mailto:dhaval@dr4cun0.com">Email</a></li>
+        <li><a href="https://github.com/dhaval17">GitHub</a></li>
+        <li><a href="https://in.linkedin.com/in/dhavalchauhan17">LinkedIn</a></li>
+        <li><a href="https://twitter.com/17haval">X</a></li>
+        <li><a href="https://blog.dr4cun0.com/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
